@@ -1,0 +1,2 @@
+10:02:12 INFO    src.api.account_api: Created account qa.signup.a9ff9599@example.com via API
+10:02:28 INFO    src.api.account_api: Deleted account qa.signup.a9ff9599@example.com via API
