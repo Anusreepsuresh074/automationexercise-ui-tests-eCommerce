@@ -1,0 +1,1 @@
+17:38:12 INFO    src.api.account_api: Deleted account qa.signup.2e676e10@example.com via API
