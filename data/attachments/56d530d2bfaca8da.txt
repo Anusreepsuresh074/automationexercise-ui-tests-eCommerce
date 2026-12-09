@@ -1,2 +1,0 @@
-12:00:49 INFO    src.api.account_api: Account qa.signup.f9ebaeca@example.com already gone
-12:00:59 INFO    src.api.account_api: Deleted account qa.signup.8b84b079@example.com via API

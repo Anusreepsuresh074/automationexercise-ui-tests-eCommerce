@@ -1,1 +1,0 @@
-12:00:37 INFO    src.api.account_api: Account qa.signup.37e7c648@example.com already gone
