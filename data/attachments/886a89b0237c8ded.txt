@@ -1,5 +1,0 @@
-16:39:40 INFO    src.api.account_api: Created account qa.signup.8f18d999@example.com via API
-16:39:53 INFO    src.api.account_api: Deleted account qa.signup.8f18d999@example.com via API
-16:39:59 INFO    src.api.account_api: Created account qa.signup.8e73dc6f@example.com via API
-16:40:06 INFO    src.api.account_api: Account qa.signup.8e73dc6f@example.com already gone
-16:40:07 INFO    src.api.account_api: Account qa.signup.8e73dc6f@example.com already gone
